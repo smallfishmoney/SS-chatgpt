@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#174b45"><title>大地的奧祕 AI 四種自主學習系統</title><link rel="stylesheet" href="style.css"></head>
+<body><header class="top"><div class="brand"><span class="brand-icon">🌏</span><div><b>大地的奧祕</b><small>AI 四種自主學習系統</small></div></div><div id="syncState" class="sync">尚未連線</div></header>
+<main class="wrap"><section class="hero"><div><p class="eyebrow">六年級自然科學習探索</p><h1>發現大地的奧祕</h1><p>先想一想，再開始探索。留下每一次提問、觀察與修正。</p></div><div class="hero-art">⛰️　🌊　🪨</div></section>
+<section class="panel" id="setup"><div class="section-head"><div><p class="eyebrow">STEP 01</p><h2>開始今天的學習</h2></div><span class="tag">匿名學習</span></div>
+<div class="grid two"><label>匿名識別碼<input id="learnerId" maxlength="40" placeholder="例如 S001（請勿輸入姓名）"></label><label>學習主題<select id="topic"><option value="3-1">3-1 大地的變動與影響</option><option value="3-2">3-2 岩石、礦物與土壤</option><option value="3-3">3-3 防災與地景保育</option></select></label></div>
+<label>本次學習目標<textarea id="goal" rows="2" placeholder="例如：我想了解河流上游、中游和下游的差異。"></textarea></label>
+<h3>選擇一種自主學習模式</h3><div class="mode-grid">
+<button class="mode-card selected" data-mode="text"><span>📖</span><b>文字教材＋AI 小幫手</b><small>閱讀、提問、分層提示</small></button>
+<button class="mode-card" data-mode="image"><span>🖼️</span><b>圖像教材＋AI 小幫手</b><small>觀察、推測、找證據</small></button>
+<button class="mode-card" data-mode="game"><span>🎮</span><b>互動遊戲自主學習</b><small>分類、配對、闖關</small></button>
+<button class="mode-card" data-mode="hands"><span>🧪</span><b>實體互動操作</b><small>預測、動手、觀察</small></button></div>
+<button class="primary" id="startBtn">建立學習紀錄並開始　→</button></section>
+<section class="panel hidden" id="workspace"><div class="section-head"><div><p class="eyebrow" id="stepLabel">STEP 02</p><h2 id="workTitle">先備思考</h2></div><span class="tag" id="modeTag"></span></div><div class="progress"><span id="progressBar"></span></div><div id="workArea"></div><div class="actions"><button class="secondary" id="backBtn">返回</button><button class="primary" id="nextBtn">下一步 →</button></div></section>
+<section class="grid two"><section class="panel"><p class="eyebrow">MY JOURNEY</p><h2>學習歷程</h2><p class="muted">查看原始想法、問題、提示、修正與測驗紀錄。</p><button class="secondary" id="historyBtn">查看本機紀錄</button><div id="historyList"></div></section><section class="panel"><p class="eyebrow">DASHBOARD</p><h2>個人學習儀表板</h2><div id="dashboard" class="stats"><div><b id="totalCount">0</b><small>學習次數</small></div><div><b id="postAvg">—</b><small>立即後測平均</small></div><div><b id="revisionCount">0</b><small>修正紀錄</small></div></div><p class="muted tiny">僅統計目前瀏覽器保存的紀錄；連接 Sheets 後可同步雲端資料。</p></section></section>
+<section class="panel"><div class="section-head"><div><p class="eyebrow">SETTINGS</p><h2>雲端資料設定</h2></div></div><label>Apps Script Web App 網址<input id="apiUrl" placeholder="https://script.google.com/macros/s/.../exec"></label><div class="actions"><button class="secondary" id="saveConfig">保存設定</button><button class="secondary" id="testApi">測試連線</button></div><p class="muted tiny">請勿將 API 金鑰或私人資料放在公開前端。資料同步狀態會如實顯示，無法確認時不會標示為成功。</p></section>
+<footer>學習資料請使用匿名識別碼。正式研究前請先以測試帳號確認資料保存、權限及家長／教師同意程序。</footer></main>
+<script src="questions.js"></script><script src="learning-content.js"></script><script src="script.js"></script></body></html>
